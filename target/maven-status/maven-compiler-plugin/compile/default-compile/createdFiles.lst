@@ -1,0 +1,5 @@
+com/example/donateservice/DonateServiceApplication.class
+com/example/donateservice/exception/GlobalExceptionHandler.class
+com/example/donateservice/repository/DonateRepository.class
+com/example/donateservice/controller/DonateController.class
+com/example/donateservice/model/Donate.class
